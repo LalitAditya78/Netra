@@ -3,61 +3,135 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Netra-Rover Monitoring System</title>
-    <link rel="stylesheet" type="text/css" href="/style.css">
-    <script src="/script.js" ></script>
+    <title>NETRA-ROVER MONITORING SYSTEM</title>
+    <link rel="stylesheet" type="text/css"  href="/style.css">
+    <!-- <script src="/script.js"></script> -->
+    <link rel="icon" href="/images/Netra logo.webp">
 </head>
 <body>
+    <!-- project-brand -->
     <header class="topbar">
-   <!-- This is for logo-->
-<div class="brand">
-<div class="brand-logo">N</div>
-<div>
-    <h1>NETRA</h1>
-    <p>Rover Monitoring System</p>
-</div>
-</div>
-  <!-- This is for Navigation Section -->
-<nav>
-    <a href="#dashboard">Dashboard</a>
-    <a href="#Fleet">Fleet</a>
-    <a href="#Telemetry">Telemetry</a>
-    <a href="#Alerts">Alerts</a>
-</nav>
-<!-- This block shows the system online, time -->
-<div class="header-right">
-    <span class="online-dot"></span>
-    <span>System Online</span>
-    <strong id="clock">--:--:--</strong>
+    <div class="brand">
+        <!-- This is for logo and tittle -->
+        <div class="brand-logo">N</div>
+        <div>
+            <h1>NETRA</h1>
+            <p>Robot Mission Control</p>
+        </div>
     </div>
-    <!-- This is for the dispatch button-->
-    <button name="dispatch-open" type="button">+Dispatch Button</button>
-    </header>
-    <!-- This is for the main content area -->
-     <main class="page">
-        <section class="kpi-grid">
-            <article class="kpi-card">
-                <span>Rover Status</span>
-              <h1 id="online count">6/6</h1>
-              <p>Active Rover Units</p>
-            </article>
-            <article class="kpi-card">
-                <span>Average Battery %</span>
-              <h1 id="average-battery">78%</h1>
-              <p>Fleet Battery %</p>
-            </article>
-            <article class="kpi-card">
-                <span>Open Alerts</span>
-              <h1 id="alert-count">6</h1>
-              <p>Active Alerts</p>
-            </article>
-            <article class="kpi-card">
-                <span>Distance Traveled</span>
-              <h1 id="distance-traveled">7.80 km</h1>
-              <p>Fleet Total Distance</p>
-            </article>
 
-        </section>
-     </main>
+
+    <!--  This for navigation section -->
+     <nav>
+        <a href="#Dashboard">Dashboard</a>
+        <a href="#Fleet">Fleet</a>
+        <a href="#Telemetry">Telemetry</a>
+        <a href="#Alerts">Alerts</a>
+     </nav>
+
+
+      <!-- Display system status and live clock -->
+       <div class="header-right">
+        <span class="onile-dot"></span>
+        <span>SYSTEM ONLINE</span>
+        <strong id="clock">--:--:--</strong>
+       </div>
+
+
+        <!-- This is for dispatch mission button -->
+         <button id="dispatch-open" type="button">+Dispatch Mission</button>
+         
+    </header>
+
+  <main class="page">
+    <!-- status of the rover  -->
+    <section class="kpi-grid">
+        <article class="kpi-card">
+            <span>ROVER ONLINE</span>
+            <h1 id="online-count">6 / 6</h1>
+            <p>Active rover units </p>
+        </article>
+         <article class="kpi-card">
+            <span>AVERAGE BATTERY</span>
+            <h1 id="average-battery">52 %</h1>
+            <p>Fleet battery level </p>
+        </article>
+         <article class="kpi-card">
+            <span>OPEN ALERT</span>
+            <h1 id="alert">0</h1>
+            <p>Requires attention</p>
+        </article>
+         <article class="kpi-card">
+            <span>Distance Today</span>
+            <h1 id="distance">14.1 KM</h1>
+            <p>Total simulated distance</p>
+        </article>
+    </section>
+    <!-- designing of the dashboard -->
+    <section id ="dashboard" class="section-heading"> 
+        <div>
+            <h2>Fleet Overview</h2>
+            <p>Monitor all campus rover activities</p>
+        </div>
+        <span class="live-tag">LIVE MONITORING</span>
+    </section>
+    <!-- FLeet table -->
+    <section class="panel" id="fleet">
+        <div class="panel-title">
+            <div>
+        <h2>Fleet Management</h2>
+        <p>Campus rover information</p>
+        </div>
+    <input type ="search" id="rover-search" placeholder ="search Rover....">
+     </div>
+     <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th> ROVER ID</th>
+                    <th>Zone</th>
+                    <th>Status</th>
+                    <th>Battery</th>
+                    <th>temperature</th>
+                </tr>
+            </thead>
+            <tbody id="fleet-body">
+                <tr>
+                 
+                </tr>
+            </tbody>
+        </table>
+     </div>
+      </section>
+      <section class="dashboard-grid">
+        <article class="panel">
+            <div class="panel-title">
+                <div>
+                    <h2>3D Digital TwiNN</h2>
+                    <p>Rover Visualization</p>
+                </div>
+                <span class="live-tag">Live Model</span>
+            </div>
+            <img class="rover-image" src="/images/rover_model.png" alt="" >
+        </article>
+
+          <article class="panel">
+            <div class="panel-title">
+                <div>
+                    <h2>Rover TeleMetry</h2>
+                    <p>Live Sensor Reading</p>
+                </div>
+                <span class="live-tag">LIVE 🔴 </span>
+            </div>
+            <video width="500px" controls autoplay loop muted >
+                <source src="/images/roverRotation.mp4" type="video/mp4">
+            </video>
+        </article>
+      </section>
+  </main>
+    <footer>
+        <p> &copy;  NETRA Monitoring System 2026</p>
+    </footer>
+ <script src="/script.js"></script>
 </body>
 </html>
