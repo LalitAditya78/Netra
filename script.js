@@ -38,7 +38,7 @@ const average=(totalBattery/rovers.length);
 const averageBattery=document.getElementById("average-battery");
 averageBattery.textContent=Math.round(average)+" % ";
 //###########
-// calutae alert count
+// calculate alert count.
 //###########
 const alertCount=rovers.reduce((count,rover)=>{
     return count+
@@ -62,7 +62,7 @@ distance_average.textContent=Math.round(average_distance) + "  km";
 updateDashboard();
 
 // **--**--****--**--**
-//Render Fleet Data
+//Render Fleet Data.
 // **--**--****--**--**
 function renderFleet(rovers){
 const fleetBody=document.getElementById("fleet-body");
